@@ -1,1 +1,2 @@
 ﻿This is document 2.
+First modification in doc2.txt
